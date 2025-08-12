@@ -1,0 +1,12 @@
+
+<!--square brackets are for property binding that is passing value to child-->
+
+<!-- round bracket is for event binding listen to child event-->
+<app-child
+[childMessage]=" hello"
+(messageEvent)="receiveMessage($event)">
+
+</app-child>
+<p> Message from Child: {{message}}</p>
+<!--property binding : passing value into child-->
+<!--event binding:listen to child event-->
